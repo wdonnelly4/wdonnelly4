@@ -11,7 +11,7 @@
 **What am I building?**
 - In the age of AI it is easy to lose our abilities to learn on our own, and choose to rely heavily on LLM's to complete our work for us.
 - As a college student, learning to balance academics with your social life can be challenging and easy to fall into the trap of using AI for everything! I have decided to take it upon myself to relearn the fundamentals and build my skills from the ground up the old school way! Well with a little help from AI here and there! All of my progress will be showcased here!
-- Utilizing Claude and Obsidian, as well as personal due dilligence, I have curated a nine phase learning roadmap to master the essential skills needed in the ever changing landscape of AI and Technology!
+- Utilizing Claude and Obsidian, as well as personal due diligence, to master the essential skills needed in the ever changing landscape of AI and Technology!
  
 **Open to any and all thoughts, comments, reccomendations, advice, tips, tricks, networking, you name it I want it! My inbox will always be open! Attached below are ways to reach me! Lets build together! Join me for the ride!**
 
